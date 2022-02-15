@@ -5,5 +5,5 @@ To record notes for assignments/projects that can be reviewed later on
 ### Email
 rainal.li@mail.utoronto.ca
 ### Journals
-[1. Account Set Up](https://github.com/bcb420-2022/Yuzi_Li/wiki/1.-Account-Set-Up)
+[1. Account Set Up](https://github.com/bcb420-2022/Yuzi_Li/wiki/1.-Account-Set-Up)  
 [2. Assignment 1: Data set selection and initial processing](https://github.com/bcb420-2022/Yuzi_Li/wiki/2.-Assignment-1:-Data-set-selection-and-initial-processing)
