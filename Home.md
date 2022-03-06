@@ -8,3 +8,4 @@ rainal.li@mail.utoronto.ca
 [1. Account Set Up](https://github.com/bcb420-2022/Yuzi_Li/wiki/1.-Account-Set-Up)  
 [2. Assignment 1: Data set selection and initial processing](https://github.com/bcb420-2022/Yuzi_Li/wiki/2.-Assignment-1:-Data-set-selection-and-initial-processing)  
 [3. Annotation Resources: Phospho.ELM](https://github.com/bcb420-2022/Yuzi_Li/wiki/3.-Annotation-Resources：Phospho.ELM)
+[4. Assignment 2: Differential gene expression and preliminary ORA](https://github.com/bcb420-2022/Yuzi_Li/wiki/4.-Assignment-2:-Differential-gene-expression-and-preliminary-ORA)
